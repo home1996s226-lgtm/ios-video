@@ -1,0 +1,25 @@
+name: HrishiVideo
+options:
+  bundleIdPrefix: com.parvati
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  HrishiVideo:
+    type: application
+    platform: iOS
+    sources:
+      - path: HrishiVideo
+    settings:
+      base:
+        PRODUCT_NAME: HrishiVideo
+        PRODUCT_BUNDLE_IDENTIFIER: com.parvati.hrishivideo
+        INFOPLIST_FILE: Support/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ARCHS: arm64
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
